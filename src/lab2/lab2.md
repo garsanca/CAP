@@ -282,6 +282,7 @@ void main()
 * Paralelizar el código **heat2d** con el paradigma OpenMP
      * Prestar especial atención a la función *step* y *diff*
      * Se recomienda utilizar la herramienta [Intel vTune](https://www.intel.com/content/www/us/en/develop/documentation/vtune-cookbook/top.html) para encontrar los cuellos de botella y evaluar la escalabilidad de la paralelización OpenMP
+     * Video de uso de [VTune en YouTube](https://www.youtube.com/watch?v=bwih8Zx9uAE)
      * No olvides que puedes combinar paralelismo del tipo SIMD con paralelismo multi-hilos en los cores (ambos soportados por OpenMP)
 
 ## Quick-sort
